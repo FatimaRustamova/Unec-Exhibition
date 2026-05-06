@@ -1,0 +1,772 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Wix+Madefor+Display:wght@400..800&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  font-family: "Montserrat", sans-serif;
+}
+
+.container {
+  max-width: 1400px;
+  width: 100%;
+  padding: 0 30px;
+  margin: auto;
+}
+
+header {
+  width: 100%;
+  position: fixed;
+  background-color: #f4f4f4;
+  z-index: 1000;
+}
+header .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header .header .logo {
+  width: 18%;
+}
+header .header .logo img {
+  width: 100%;
+  background-color: #f4f4f4;
+  cursor: pointer;
+}
+header .header .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 100px;
+}
+header .header .navbar .nav-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+header .header .navbar .nav-links a {
+  text-decoration: none;
+  color: #18233e;
+  font-weight: 600;
+  font-size: 18px;
+  transition: all 0.5s ease;
+}
+header .header .navbar .nav-links a:hover {
+  transition: all 0.5s ease;
+  position: relative;
+  top: -2px;
+}
+header .header .navbar .nav-links .active {
+  color: #e74c3c;
+}
+header .header .navbar .icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+header .header .navbar .icons img {
+  width: 30px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+main {
+  width: 100%;
+}
+main .home-header {
+  padding: 400px 0;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+main .home-header img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+  filter: blur(3px);
+}
+main .home-header .header-cover {
+  margin-top: 30px;
+  padding: 50px;
+  background-color: #f4f4f4;
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  border-radius: 50px;
+  box-shadow: 0px 0px 10px 2px #679f92;
+}
+main .home-header .header-cover h1 {
+  color: #18233e;
+  font-size: 40px;
+  position: relative;
+}
+main .home-header .header-cover h1::after {
+  position: absolute;
+  content: "";
+  left: 215px;
+  top: 55px;
+  width: 100px;
+  height: 5px;
+  background-color: #679f92;
+}
+main .home-header .header-cover p {
+  font-size: 18px;
+  margin-top: 10px;
+}
+main .home-header .header-cover .btn {
+  padding: 20px;
+  background-color: #679f92;
+  border: none;
+  color: #ffffff;
+  border-radius: 50px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+main .home-header .header-cover .btn:hover {
+  scale: 1.1;
+}
+main .info-section {
+  width: 100%;
+  padding: 70px 0;
+  background-color: #f4f4f4;
+}
+main .info-section .info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main .info-section .info .info-card {
+  width: 20%;
+  border-radius: 10%;
+  padding: 30px 0;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0px 0px 10px 2px #939393;
+}
+main .info-section .info .info-card .icon {
+  background-color: #f4f4f4;
+  padding: 15px;
+  border-radius: 100%;
+}
+main .info-section .info .info-card .icon i {
+  color: #679f92;
+  font-size: 25px;
+}
+main .info-section .info .info-card .title {
+  font-weight: 600;
+  color: #18233e;
+  font-size: 18px;
+}
+main .info-section .info .info-card .value {
+  font-size: 17px;
+}
+main .highlight-section {
+  width: 100%;
+  padding: 80px 0;
+}
+main .highlight-section .preview-gallery {
+  display: flex;
+  flex-direction: column;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+}
+main .highlight-section .preview-gallery h2 {
+  color: #18233e;
+  font-size: 35px;
+  position: relative;
+}
+main .highlight-section .preview-gallery h2::after {
+  position: absolute;
+  content: "";
+  left: 150px;
+  top: 50px;
+  width: 100px;
+  height: 5px;
+  background-color: #679f92;
+}
+main .highlight-section .preview-gallery .preview-cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+main .highlight-section .preview-gallery .preview-cards img {
+  width: 23%;
+  height: 400px;
+  object-fit: cover;
+  border: 5px solid #679f92;
+  box-shadow: 0px 0px 8px 2px #679f92;
+  transition: all 0.5s ease;
+  overflow: hidden;
+}
+main .highlight-section .preview-gallery .preview-cards img:hover {
+  cursor: pointer;
+  scale: 1.1;
+}
+main .highlight-section .preview-gallery .preview-cards .rotate1 {
+  transform: rotate(5deg);
+}
+main .highlight-section .preview-gallery .preview-cards .rotate2 {
+  transform: rotate(-5deg);
+}
+main .gallery-head {
+  padding: 150px 0 250px 0;
+  position: relative;
+}
+main .gallery-head .filter-gallery {
+  position: absolute;
+  bottom: -60px;
+  left: 40%;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0px 0px 5px 2px #939393;
+}
+main .gallery-head .filter-gallery .filtered {
+  padding: 10px;
+  border-radius: 30px;
+  border: 1px solid #679f92;
+  font-weight: 600;
+  color: #18233e;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+main .gallery-head .filter-gallery .filtered:hover {
+  scale: 1.1;
+}
+main .gallery-head .filter-gallery .filter-active {
+  background-color: #679f92;
+  color: #f4f4f4;
+}
+main .gallery-head img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+  filter: brightness(40%);
+}
+main .gallery-head .gallery-title {
+  width: 40%;
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+}
+main .gallery-head .gallery-title h1 {
+  color: #f4f4f4;
+  font-size: 40px;
+}
+main .gallery-head .gallery-title p {
+  color: #f4f4f4;
+  font-size: 17px;
+  margin-top: 20px;
+}
+main .gallery-head .gallery-title .underline {
+  position: relative;
+}
+main .gallery-head .gallery-title .underline::after {
+  position: absolute;
+  content: "";
+  left: 0;
+  top: 50px;
+  width: 100px;
+  height: 5px;
+  background-color: #679f92;
+}
+main .photo-gallery, main .video-gallery, main .student-gallery {
+  padding: 80px 0;
+  background-color: #f4f4f4;
+}
+main .photo-gallery h2, main .video-gallery h2, main .student-gallery h2 {
+  color: #18233e;
+  font-size: 35px;
+  position: relative;
+}
+main .photo-gallery h2::after, main .video-gallery h2::after, main .student-gallery h2::after {
+  position: absolute;
+  content: "";
+  left: 0;
+  top: 50px;
+  width: 100px;
+  height: 5px;
+  background-color: #e74c3c;
+}
+main .photo-gallery p, main .video-gallery p, main .student-gallery p {
+  margin-top: 25px;
+  font-size: 17px;
+}
+main .photo-gallery .gallery-cards, main .video-gallery .gallery-cards, main .student-gallery .gallery-cards {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+main .photo-gallery .gallery-cards .gallery-card, main .video-gallery .gallery-cards .gallery-card, main .student-gallery .gallery-cards .gallery-card {
+  width: 24%;
+  height: 450px;
+  margin-top: 30px;
+  overflow: hidden;
+  box-shadow: 0px 0px 5px 0px #18233e;
+}
+main .photo-gallery .gallery-cards .gallery-card img, main .photo-gallery .gallery-cards .gallery-card video, main .video-gallery .gallery-cards .gallery-card img, main .video-gallery .gallery-cards .gallery-card video, main .student-gallery .gallery-cards .gallery-card img, main .student-gallery .gallery-cards .gallery-card video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+main .photo-gallery .gallery-cards .gallery-card img:hover, main .video-gallery .gallery-cards .gallery-card img:hover, main .student-gallery .gallery-cards .gallery-card img:hover {
+  scale: 1.1;
+}
+main .about-page, main .contact-page {
+  padding: 150px 0 50px 0;
+  position: relative;
+}
+main .about-page img, main .contact-page img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+  filter: brightness(40%);
+}
+main .about-page .about, main .about-page .contact-header, main .contact-page .about, main .contact-page .contact-header {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+main .about-page .about h1, main .about-page .contact-header h1, main .contact-page .about h1, main .contact-page .contact-header h1 {
+  font-size: 40px;
+  color: #ffffff;
+  position: relative;
+}
+main .about-page .about h1::after, main .about-page .contact-header h1::after, main .contact-page .about h1::after, main .contact-page .contact-header h1::after {
+  position: absolute;
+  content: "";
+  left: 70px;
+  top: 55px;
+  width: 100px;
+  height: 5px;
+  background-color: #679f92;
+}
+main .about-page .about .text, main .about-page .contact-header .text, main .contact-page .about .text, main .contact-page .contact-header .text {
+  width: 50%;
+  margin-top: 20px;
+}
+main .about-page .about .text p, main .about-page .contact-header .text p, main .contact-page .about .text p, main .contact-page .contact-header .text p {
+  color: #f4f4f4;
+  margin-top: 20px;
+  text-align: center;
+  font-size: 17px;
+}
+main .about-exhibition {
+  padding: 100px 0;
+  background-color: #f4f4f4;
+}
+main .about-exhibition .parts {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main .about-exhibition .parts .left {
+  width: 45%;
+}
+main .about-exhibition .parts .left h2 {
+  color: #18233e;
+  font-size: 30px;
+  position: relative;
+}
+main .about-exhibition .parts .left h2::after {
+  position: absolute;
+  content: "";
+  left: 0;
+  top: 45px;
+  width: 100px;
+  height: 5px;
+  background-color: #e74c3c;
+}
+main .about-exhibition .parts .left .text {
+  margin-top: 40px;
+}
+main .about-exhibition .parts .left .text p {
+  font-weight: 450;
+  font-size: 18px;
+  margin-top: 15px;
+}
+main .about-exhibition .parts .right {
+  width: 45%;
+}
+main .about-exhibition .parts .right img {
+  width: 90%;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0px 0px 10px 2px #679f92;
+  transition: all 0.5s ease;
+}
+main .about-exhibition .parts .right img:hover {
+  scale: 1.05;
+  cursor: pointer;
+}
+main .about-method {
+  padding: 100px 0;
+  background-color: #18233e;
+}
+main .about-method .method {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+main .about-method .method .top-method {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+main .about-method .method .top-method h2 {
+  font-size: 30px;
+  color: #f4f4f4;
+  text-transform: uppercase;
+}
+main .about-method .method .top-method p {
+  font-weight: 450;
+  font-size: 17px;
+  color: #f4f4f4;
+  text-align: center;
+}
+main .about-method .method .bottom-method {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+main .about-method .method .bottom-method p {
+  font-weight: 450;
+  font-size: 17px;
+  color: #f4f4f4;
+  text-align: center;
+}
+main .about-method .method .bottom-method .requirements {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main .about-method .method .bottom-method .requirements .require {
+  width: 20%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+main .about-method .method .bottom-method .requirements .require .method-icons {
+  padding: 10px;
+  border: 2px solid #679f92;
+  border-radius: 100%;
+}
+main .about-method .method .bottom-method .requirements .require .method-icons i {
+  font-size: 30px;
+  color: #679f92;
+}
+main .about-method .method .bottom-method .requirements .require p {
+  font-weight: 500;
+  font-size: 18px;
+  color: #f4f4f4;
+  text-align: center;
+}
+main .about-method .method .bottom-method .requirements .require span {
+  font-size: 16px;
+  color: #f4f4f4;
+  text-align: center;
+}
+main .about-method .method .bottom-method .requirements hr {
+  border: 1px solid #679f92;
+  height: 200px;
+}
+main .contact {
+  padding: 80px 0;
+  background-color: #f4f4f4;
+}
+main .contact .contact-center {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main .contact .contact-center .contact-left, main .contact .contact-center .contact-right {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+main .contact .contact-center .contact-left h2, main .contact .contact-center .contact-right h2 {
+  color: #18233e;
+  font-size: 30px;
+  position: relative;
+}
+main .contact .contact-center .contact-left h2::after, main .contact .contact-center .contact-right h2::after {
+  position: absolute;
+  content: "";
+  left: 0;
+  top: 50px;
+  width: 100px;
+  height: 5px;
+  background-color: #e74c3c;
+}
+main .contact .contact-center .contact-left p, main .contact .contact-center .contact-right p {
+  font-size: 17px;
+  margin-top: 10px;
+}
+main .contact .contact-center .contact-left .contact-detail, main .contact .contact-center .contact-right .contact-detail {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin-top: 15px;
+  gap: 30px;
+}
+main .contact .contact-center .contact-left .contact-detail .detail-icon, main .contact .contact-center .contact-right .contact-detail .detail-icon {
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #E1F1EA;
+}
+main .contact .contact-center .contact-left .contact-detail .detail-icon i, main .contact .contact-center .contact-right .contact-detail .detail-icon i {
+  font-size: 20px;
+  color: #679f92;
+}
+main .contact .contact-center .contact-left .contact-detail .detail, main .contact .contact-center .contact-right .contact-detail .detail {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 10px;
+}
+main .contact .contact-center .contact-left .contact-detail .detail .bold, main .contact .contact-center .contact-right .contact-detail .detail .bold {
+  font-weight: 600;
+  color: #18233e;
+  font-size: 17px;
+}
+main .contact .contact-center .contact-left .contact-detail .detail span, main .contact .contact-center .contact-right .contact-detail .detail span {
+  font-size: 15px;
+}
+main .contact .contact-center .contact-left .message, main .contact .contact-center .contact-right .message {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0px 0px 10px 0px #679f92;
+}
+main .contact .contact-center .contact-left .message h2, main .contact .contact-center .contact-right .message h2 {
+  color: #18233e;
+  font-size: 30px;
+  position: relative;
+}
+main .contact .contact-center .contact-left .message h2::after, main .contact .contact-center .contact-right .message h2::after {
+  position: absolute;
+  content: "";
+  left: 0;
+  top: 50px;
+  width: 100px;
+  height: 5px;
+  background-color: #e74c3c;
+}
+main .contact .contact-center .contact-left .message .input, main .contact .contact-center .contact-right .message .input {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+main .contact .contact-center .contact-left .message .input .input-flex, main .contact .contact-center .contact-right .message .input .input-flex {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main .contact .contact-center .contact-left .message .input .input-flex input[type=text], main .contact .contact-center .contact-right .message .input .input-flex input[type=text] {
+  width: 49%;
+  padding: 20px;
+  border: 1px solid #679f92;
+  border-radius: 10px;
+}
+main .contact .contact-center .contact-left .message .input input[type=text], main .contact .contact-center .contact-left .message .input textarea, main .contact .contact-center .contact-right .message .input input[type=text], main .contact .contact-center .contact-right .message .input textarea {
+  width: 100%;
+  padding: 20px;
+  border: 1px solid #679f92;
+  border-radius: 10px;
+}
+main .contact .contact-center .contact-left .message .message-btn, main .contact .contact-center .contact-right .message .message-btn {
+  width: 100%;
+  padding: 10px 0;
+  background-color: #679f92;
+  border: none;
+  border-radius: 20px;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+main .contact .contact-center .contact-left .message .message-btn:hover, main .contact .contact-center .contact-right .message .message-btn:hover {
+  background-color: #517970;
+}
+main .map-section {
+  padding: 50px 0;
+}
+main .map-section .map {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+main .map-section .map h2 {
+  color: #18233e;
+  font-size: 30px;
+  position: relative;
+}
+main .map-section .map h2::after {
+  position: absolute;
+  content: "";
+  left: 0;
+  top: 50px;
+  width: 100px;
+  height: 5px;
+  background-color: #e74c3c;
+}
+main .map-section .map iframe {
+  width: 100%;
+  height: 300px;
+  border-radius: 20px;
+}
+main footer {
+  padding: 50px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #18233e;
+}
+main footer .foot {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+main footer .foot .bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main footer .foot .bottom .footer-about {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+main footer .foot .bottom .footer-about img {
+  width: 60%;
+}
+main footer .foot .bottom .footer-about p {
+  color: #f4f4f4;
+  font-size: 17px;
+}
+main footer .foot .bottom .footer-about .icons {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 20px;
+}
+main footer .foot .bottom .footer-about .icons img {
+  width: 35px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+main footer .foot .bottom .foot-nav {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding-left: 150px;
+}
+main footer .foot .bottom .foot-nav p {
+  font-weight: 600;
+  color: #f4f4f4;
+  font-size: 18px;
+}
+main footer .foot .bottom .foot-nav .nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+main footer .foot .bottom .foot-nav .nav-links a {
+  text-decoration: none;
+  color: #f4f4f4;
+  font-size: 15px;
+}
+main footer .foot .bottom .foot-nav .nav-links a i {
+  color: #679f92;
+  margin-right: 10px;
+}
+main footer .foot .bottom .foot-nav .foot-contact {
+  color: #f4f4f4;
+  font-size: 15px;
+}
+main footer .foot .bottom .foot-nav .foot-contact i {
+  color: #679f92;
+  margin-right: 10px;
+}
+main footer .foot hr {
+  border: none;
+  height: 1px;
+  background-color: #679f92;
+}
+main footer .foot .copyrighter {
+  text-align: center;
+  color: #f4f4f4;
+  font-size: 17px;
+}
+main .up {
+  visibility: hidden;
+  position: fixed;
+  right: 10px;
+  bottom: 10px;
+  width: 45px;
+  height: 45px;
+  background-color: #679f92;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+main .up i {
+  font-size: 25px;
+  color: #f4f4f4;
+}/*# sourceMappingURL=style.css.map */
