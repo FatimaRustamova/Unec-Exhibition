@@ -39,3 +39,17 @@ up.addEventListener("click", ()=> {
         behavior: "smooth"
     })
 })
+
+let menu = document.querySelectorAll(".menu");
+let modalMenu = document.querySelector(".modal-menu");
+
+menu.forEach((element)=>{
+    element.addEventListener("click", ()=> {
+        if(modalMenu.style.top == "100px"){
+            modalMenu.style.top = "-250px"
+        }
+        else{
+            modalMenu.style.top = "100px"
+        }
+    })
+})

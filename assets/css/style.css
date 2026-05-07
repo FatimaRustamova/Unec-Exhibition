@@ -8,7 +8,7 @@
 }
 
 .container {
-  max-width: 1400px;
+  max-width: 1350px;
   width: 100%;
   padding: 0 30px;
   margin: auto;
@@ -16,6 +16,7 @@
 
 header {
   width: 100%;
+  padding: 10px 0;
   position: fixed;
   background-color: #f4f4f4;
   z-index: 1000;
@@ -26,7 +27,7 @@ header .header {
   align-items: center;
 }
 header .header .logo {
-  width: 18%;
+  width: 250px;
 }
 header .header .logo img {
   width: 100%;
@@ -60,6 +61,13 @@ header .header .navbar .nav-links a:hover {
 header .header .navbar .nav-links .active {
   color: #e74c3c;
 }
+header .header .navbar .list {
+  display: none;
+}
+header .header .navbar .list .menu {
+  color: #18233e;
+  font-size: 35px;
+}
 header .header .navbar .icons {
   display: flex;
   justify-content: center;
@@ -70,6 +78,40 @@ header .header .navbar .icons img {
   width: 30px;
   border-radius: 5px;
   cursor: pointer;
+}
+header .header .modal-menu {
+  position: fixed;
+  width: 100%;
+  top: -250px;
+  left: 0;
+  padding: 20px;
+  background-color: #f4f4f4;
+  z-index: 2000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+header .header .modal-menu .nav-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 40px;
+}
+header .header .modal-menu .nav-links a {
+  text-decoration: none;
+  color: #18233e;
+  font-weight: 600;
+  font-size: 17px;
+  transition: all 0.5s ease;
+}
+header .header .modal-menu .nav-links a:hover {
+  transition: all 0.5s ease;
+  position: relative;
+  top: -2px;
+}
+header .header .modal-menu .nav-links .active {
+  color: #e74c3c;
 }
 
 main {
@@ -206,6 +248,7 @@ main .highlight-section .preview-gallery .preview-cards {
   display: flex;
   justify-content: center;
   align-items: center;
+  flex-wrap: wrap;
   gap: 30px;
 }
 main .highlight-section .preview-gallery .preview-cards img {
@@ -278,23 +321,21 @@ main .gallery-head .gallery-title {
 main .gallery-head .gallery-title h1 {
   color: #f4f4f4;
   font-size: 40px;
+  position: relative;
+}
+main .gallery-head .gallery-title h1::after {
+  position: absolute;
+  content: "";
+  left: 0;
+  top: 55px;
+  width: 100px;
+  height: 5px;
+  background-color: #679f92;
 }
 main .gallery-head .gallery-title p {
   color: #f4f4f4;
   font-size: 17px;
   margin-top: 20px;
-}
-main .gallery-head .gallery-title .underline {
-  position: relative;
-}
-main .gallery-head .gallery-title .underline::after {
-  position: absolute;
-  content: "";
-  left: 0;
-  top: 50px;
-  width: 100px;
-  height: 5px;
-  background-color: #679f92;
 }
 main .photo-gallery, main .video-gallery, main .student-gallery {
   padding: 80px 0;
@@ -397,7 +438,7 @@ main .about-exhibition .parts {
   align-items: center;
 }
 main .about-exhibition .parts .left {
-  width: 45%;
+  width: 47%;
 }
 main .about-exhibition .parts .left h2 {
   color: #18233e;
@@ -422,10 +463,10 @@ main .about-exhibition .parts .left .text p {
   margin-top: 15px;
 }
 main .about-exhibition .parts .right {
-  width: 45%;
+  width: 47%;
 }
 main .about-exhibition .parts .right img {
-  width: 90%;
+  width: 100%;
   object-fit: cover;
   border-radius: 20px;
   box-shadow: 0px 0px 10px 2px #679f92;
@@ -690,7 +731,7 @@ main footer .foot .bottom .footer-about {
   gap: 20px;
 }
 main footer .foot .bottom .footer-about img {
-  width: 60%;
+  width: 250px;
 }
 main footer .foot .bottom .footer-about p {
   color: #f4f4f4;
@@ -708,7 +749,7 @@ main footer .foot .bottom .footer-about .icons img {
   cursor: pointer;
 }
 main footer .foot .bottom .foot-nav {
-  width: 30%;
+  width: 33%;
   display: flex;
   flex-direction: column;
   gap: 25px;
@@ -769,4 +810,312 @@ main .up {
 main .up i {
   font-size: 25px;
   color: #f4f4f4;
+}
+
+@media screen and (max-width: 1200px) {
+  main .highlight-section .preview-gallery .preview-cards img {
+    width: 45%;
+  }
+  main .about-exhibition .parts .left {
+    width: 50%;
+  }
+  main .about-exhibition .parts .left h2::after {
+    top: 75px;
+  }
+  main footer .foot .bottom .foot-nav {
+    padding: 50px;
+  }
+}
+@media screen and (max-width: 920px) {
+  header .header .navbar {
+    gap: 20px;
+  }
+  header .header .navbar .nav-links li a {
+    font-size: 17px;
+  }
+  main .gallery-head .gallery-title {
+    width: 50%;
+  }
+  main .about-exhibition .parts .left .text p {
+    font-size: 17px;
+  }
+  main .contact .contact-center .contact-left {
+    width: 48%;
+  }
+  main .contact .contact-center .contact-right {
+    width: 48%;
+  }
+  main footer .foot .bottom .foot-nav {
+    padding: 0px;
+  }
+  main footer .foot .bottom .footer-about p {
+    font-size: 16px;
+  }
+}
+@media screen and (max-width: 768px) {
+  header .header .navbar {
+    gap: 50px;
+  }
+  header .header .navbar .nav-links {
+    display: none;
+  }
+  header .header .navbar .list {
+    display: flex;
+  }
+  header .header .navbar .icons img {
+    width: 25px;
+  }
+  main .info-section .info {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+  main .info-section .info .info-card {
+    width: 40%;
+  }
+  main .info-section .info .info-card .icon .title {
+    font-size: 17px;
+  }
+  main .info-section .info .info-card .icon .value {
+    font-size: 16px;
+  }
+  main .home-header .header-cover {
+    padding: 30px;
+  }
+  main .home-header .header-cover h1 {
+    font-size: 30px;
+  }
+  main .home-header .header-cover h1::after {
+    left: 150px;
+    top: 50px;
+  }
+  main .home-header .header-cover p {
+    font-size: 17px;
+  }
+  main .home-header .header-cover .btn {
+    font-size: 17px;
+  }
+  main .highlight-section .preview-gallery h2 {
+    font-size: 30px;
+  }
+  main .highlight-section .preview-gallery h2::after {
+    left: 120px;
+  }
+  main .gallery-head .filter-gallery {
+    left: 30%;
+  }
+  main .gallery-head .gallery-title h1 {
+    font-size: 30px;
+  }
+  main .gallery-head .gallery-title h1::after {
+    top: 45px;
+  }
+  main .gallery-head .gallery-title p {
+    font-size: 16px;
+  }
+  main .photo-gallery h2, main .video-gallery h2, main .student-gallery h2 {
+    font-size: 30px;
+  }
+  main .photo-gallery h2::after, main .video-gallery h2::after, main .student-gallery h2::after {
+    top: 45px;
+  }
+  main .photo-gallery p, main .video-gallery p, main .student-gallery p {
+    font-size: 16px;
+  }
+  main .photo-gallery .gallery-cards .gallery-card, main .video-gallery .gallery-cards .gallery-card, main .student-gallery .gallery-cards .gallery-card {
+    width: 47%;
+  }
+  main .about-page .about h1, main .about-page .contact-header h1, main .contact-page .about h1, main .contact-page .contact-header h1 {
+    font-size: 30px;
+  }
+  main .about-page .about h1::after, main .about-page .contact-header h1::after, main .contact-page .about h1::after, main .contact-page .contact-header h1::after {
+    top: 45px;
+    left: 45px;
+  }
+  main .about-page .about .text p, main .about-page .contact-header .text p, main .contact-page .about .text p, main .contact-page .contact-header .text p {
+    font-size: 16px;
+  }
+  main .about-exhibition .parts {
+    flex-direction: column;
+    gap: 20px;
+  }
+  main .about-exhibition .parts .left {
+    width: 100%;
+  }
+  main .about-exhibition .parts .left h2 {
+    font-size: 30px;
+  }
+  main .about-exhibition .parts .left h2::after {
+    top: 40px;
+  }
+  main .about-exhibition .parts .left .text p {
+    font-size: 16px;
+  }
+  main .about-exhibition .parts .right {
+    width: 100%;
+  }
+  main .about-method .method .top-method h2 {
+    font-size: 25px;
+  }
+  main .about-method .method .top-method p {
+    font-size: 16px;
+  }
+  main .about-method .method .top-method .bottom-method p {
+    font-size: 16px;
+  }
+  main .about-method .method .bottom-method .requirements {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+  main .about-method .method .bottom-method .requirements .require {
+    width: 40%;
+  }
+  main .about-method .method .bottom-method .requirements .require .method-icons i {
+    font-size: 25px;
+  }
+  main .about-method .method .bottom-method .requirements .require p {
+    font-size: 17px;
+  }
+  main .about-method .method .bottom-method .requirements .require span {
+    font-size: 15px;
+  }
+  main .about-method .method .bottom-method .requirements hr {
+    display: none;
+  }
+  main .contact .contact-center {
+    flex-direction: column;
+    gap: 80px;
+  }
+  main .contact .contact-center .contact-left {
+    width: 100%;
+  }
+  main .contact .contact-center .contact-left .message h2 {
+    font-size: 25px;
+  }
+  main .contact .contact-center .contact-left .message h2::after {
+    top: 40px;
+  }
+  main .contact .contact-center .contact-left .message .message-btn {
+    font-size: 17px;
+  }
+  main .contact .contact-center .contact-right {
+    width: 100%;
+  }
+  main .contact .contact-center .contact-right h2 {
+    font-size: 25px;
+  }
+  main .contact .contact-center .contact-right h2::after {
+    top: 40px;
+  }
+  main .contact .contact-center .contact-right p {
+    font-size: 16px;
+  }
+  main .map-section .map h2 {
+    font-size: 25px;
+  }
+  main .map-section .map h2::after {
+    top: 40px;
+  }
+  main .map-section .map iframe {
+    height: 250px;
+  }
+  main footer .foot .bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+  }
+  main footer .foot .bottom .footer-about {
+    width: 50%;
+  }
+  main footer .foot .bottom .footer-about .icons img {
+    width: 25px;
+  }
+  main footer .foot .bottom .foot-nav {
+    width: 100%;
+  }
+  main footer .foot .bottom .foot-nav .nav-links {
+    flex-direction: row;
+  }
+  main footer .foot .bottom .foot-nav .nav-links a {
+    display: flex;
+  }
+  main footer .foot .bottom .foot-contact {
+    flex-direction: row;
+  }
+  main footer .foot .copyrighter {
+    font-size: 16px;
+  }
+}
+@media screen and (max-width: 576px) {
+  main .home-header .header-cover {
+    width: 100%;
+  }
+  main .home-header .header-cover h1 {
+    font-size: 25px;
+  }
+  main .home-header .header-cover h1::after {
+    left: 120px;
+    top: 40px;
+  }
+  main .home-header .header-cover p {
+    font-size: 16px;
+    text-align: center;
+  }
+  main .home-header .header-cover .btn {
+    font-size: 16px;
+  }
+  main .info .info-card .icon .title {
+    font-size: 16px;
+  }
+  main .info .info-card .icon .value {
+    font-size: 15px;
+  }
+  main .highlight-section .preview-gallery h2 {
+    font-size: 25px;
+  }
+  main .highlight-section .preview-gallery h2::after {
+    left: 100px;
+  }
+  main .gallery-head .filter-gallery {
+    left: 30px;
+    padding: 10px;
+    bottom: -40px;
+  }
+  main .gallery-head .gallery-title {
+    width: 80%;
+  }
+  main .about-page .about .text, main .about-page .contact-header .text, main .contact-page .about .text, main .contact-page .contact-header .text {
+    width: 100%;
+  }
+  main .about-exhibition .parts .left h2 {
+    font-size: 25px;
+  }
+  main .about-exhibition .parts .left h2::after {
+    top: 40px;
+  }
+  main .about-exhibition .parts .left .text p {
+    font-size: 15px;
+  }
+  main .contact .contact-center .contact-left .message .message-btn {
+    font-size: 16px;
+  }
+  main .contact .contact-center .contact-right .contact-detail .detail .bold {
+    font-size: 16px;
+  }
+  main .contact .contact-center .contact-right .contact-detail .detail span {
+    font-size: 14px;
+  }
+  main footer .foot .copyrighter {
+    font-size: 15px;
+  }
+  main footer .foot .bottom .footer-about {
+    width: 100%;
+  }
+  main footer .foot .bottom .footer-about img {
+    width: 200px;
+  }
+}
+@media screen and (max-width: 460px) {
+  main .about-exhibition .parts .left h2::after {
+    top: 70px;
+  }
 }/*# sourceMappingURL=style.css.map */

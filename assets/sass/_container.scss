@@ -9,7 +9,7 @@
 }
 
 .container{
-    max-width: 1400px;
+    max-width: 1350px;
     width: 100%;
     padding: 0 30px;
     margin: auto;
@@ -17,20 +17,21 @@
 
 header{
     width: 100%;
+    padding: 10px 0;
     position: fixed;
     background-color: $color4;
     z-index: 1000;
     .header{
         @include flex;
         .logo {
-            width: 18%;
+            width: 250px;
             img{
                 width: 100%;
                 background-color: $color4;
                 cursor: pointer;
             }
           }
-        .navbar {
+          .navbar {
             @include flex;
             gap: 100px;
               .nav-links {
@@ -52,6 +53,13 @@ header{
                     color: $color3;
                 }
               }
+              .list{
+                display: none;
+                .menu{
+                    color: $color1;
+                    font-size: 35px;
+                }
+              }
               .icons{
                 @include center;
                 gap: 20px;
@@ -62,6 +70,36 @@ header{
                 }
               }
           }
+          .modal-menu{
+            position: fixed;
+            width: 100%;
+            top: -250px;
+            left: 0;
+            padding: 20px;
+            background-color: $color4;
+            z-index: 2000;
+            @include center;
+            .nav-links {
+                @include center;
+                flex-direction: column;
+                gap: 40px;
+                a{
+                    text-decoration: none;
+                    color: $color1;
+                    font-weight: 600;
+                    font-size: 17px;
+                    transition: all .5s ease;
+                    &:hover{
+                        transition: all .5s ease;
+                        position: relative;
+                        top: -2px;
+                    }
+                  }
+                .active {
+                    color: $color3;
+                }
+              }
+        }
     }
 }
 
@@ -185,6 +223,7 @@ main{
             }
             .preview-cards{
                 @include center;
+                flex-wrap: wrap;
                 gap: 30px;
                 img{
                     width: 23%;
@@ -255,23 +294,21 @@ main{
             h1{
                 color: $color4;
                 font-size: 40px;
-            }
-            p{
-                color: $color4;
-                font-size: 17px;
-                margin-top: 20px;
-            }
-            .underline{
                 position: relative;
                 &::after{
                     position: absolute;
                     content: "";
                     left: 0;
-                    top: 50px;
+                    top: 55px;
                     width: 100px;
                     height: 5px;
                     background-color: $color2;
                 }
+            }
+            p{
+                color: $color4;
+                font-size: 17px;
+                margin-top: 20px;
             }
         }
     }
@@ -371,7 +408,7 @@ main{
         .parts{
             @include flex;
             .left{
-                width: 45%;
+                width: 47%;
                 h2{
                     color: $color1;
                     font-size: 30px;
@@ -396,9 +433,9 @@ main{
                 }
             }
             .right{
-                width: 45%;
+                width: 47%;
                 img{
-                    width: 90%;
+                    width: 100%;
                     object-fit: cover;
                     border-radius: 20px;
                     box-shadow: 0px 0px 10px 2px $color2;
@@ -638,7 +675,7 @@ main{
                     @include column;
                     gap: 20px;
                     img{
-                        width: 60%;
+                        width: 250px;
                     }
                     p{
                         color: $color4;
@@ -655,7 +692,7 @@ main{
                       }
                 }
                 .foot-nav{
-                    width: 30%;
+                    width: 33%;
                     @include column;
                     gap: 25px;
                     padding-left: 150px;
@@ -715,6 +752,492 @@ main{
         i{
             font-size: 25px;
             color: $color4;
+        }
+    }
+}
+
+@media screen and (max-width:1200px){
+    main{
+        .highlight-section{
+            .preview-gallery{
+                .preview-cards{
+                    img{
+                        width: 45%;
+                    }
+                }
+            }
+        }
+    }
+    main{
+        .about-exhibition{
+            .parts{
+                .left{
+                    width: 50%;
+                    h2{
+                        &::after{
+                            top: 75px;
+                        }
+                    }
+                }
+            }
+        }
+        footer{
+            .foot{
+                .bottom{
+                    .foot-nav{
+                        padding: 50px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width:920px){
+    header{
+        .header{
+            .navbar{
+                gap: 20px;
+                .nav-links{
+                    li{
+                        a{
+                            font-size: 17px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    main{
+        .gallery-head{
+            .gallery-title{
+                width: 50%;
+            }
+        }
+        .about-exhibition{
+            .parts{
+                .left{
+                    .text{
+                        p{
+                            font-size: 17px;
+                        }
+                    }
+                }
+            }
+        }
+        .contact{
+            .contact-center{
+                .contact-left{
+                    width: 48%;
+                }
+                .contact-right{
+                    width: 48%;
+                }
+            }
+        }
+        footer{
+            .foot{
+                .bottom{
+                    .foot-nav{
+                        padding: 0px;
+                    }
+                    .footer-about{
+                        p{
+                            font-size: 16px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width:768px){
+    header{
+        .header{
+            .navbar{
+                gap: 50px;
+                .nav-links{
+                    display: none;
+                }
+                .list{
+                    display: flex;
+                }
+                .icons{
+                    img{
+                        width: 25px;
+                    }
+                }
+            }
+        }
+    }
+    main{
+        .info-section{
+            .info{
+                flex-wrap: wrap;
+                gap: 30px;
+                .info-card{
+                    width: 40%;
+                    .icon{
+                        .title{
+                            font-size: 17px;
+                        }
+                        .value{
+                            font-size: 16px;
+                        }
+                    }
+                }
+            }
+        }
+        .home-header{
+            .header-cover{
+                padding: 30px;
+                h1{
+                    font-size: 30px;
+                    &::after{
+                        left: 150px;
+                        top: 50px;
+                    }
+                }
+                p{
+                    font-size: 17px;
+                }
+                .btn{
+                    font-size: 17px;
+                }
+            }
+        }
+        .highlight-section{
+            .preview-gallery{
+                h2{
+                    font-size: 30px;
+                    &::after{
+                        left: 120px;
+                    }
+                }
+            }
+        }
+        .gallery-head{
+            .filter-gallery{
+                left: 30%;
+            }
+            .gallery-title{
+                h1{
+                    font-size: 30px;
+                    &::after{
+                        top: 45px;
+                    }
+                }
+                p{
+                    font-size: 16px;
+                }
+            }
+        }
+        .photo-gallery, .video-gallery, .student-gallery{
+            h2{
+                font-size: 30px;
+                &::after{
+                    top: 45px;
+                }
+            }
+            p{
+                font-size: 16px;
+            }
+            .gallery-cards{
+                .gallery-card{
+                    width: 47%;
+                }
+            }
+        }
+        .about-page, .contact-page{
+            .about, .contact-header{
+                h1{
+                    font-size: 30px;
+                    &::after{
+                        top: 45px;
+                        left: 45px;
+                    }  
+                }
+                .text{
+                    p{
+                        font-size: 16px;
+                    }
+                }
+            }
+        }
+        .about-exhibition{
+            .parts{
+                flex-direction: column;
+                gap: 20px;
+                .left{
+                    width: 100%;
+                    h2{
+                        font-size: 30px;
+                        &::after{
+                            top: 40px;
+                        }
+                    }
+                    .text{
+                        p{
+                            font-size: 16px;
+                        }
+                    }
+                }
+                .right{
+                    width: 100%;
+                }
+            }
+        }
+        .about-method{
+            .method{
+                .top-method{
+                    h2{
+                        font-size: 25px;
+                    }
+                    p{
+                        font-size: 16px;
+                    }
+                    .bottom-method{
+                        p{
+                            font-size: 16px;
+                        }
+                    }
+                }
+                .bottom-method{
+                    .requirements{
+                        flex-wrap: wrap;
+                        gap: 30px;
+                        .require{
+                            width: 40%;
+                            .method-icons{
+                                i{
+                                    font-size: 25px;
+                                }
+                            }
+                            p{
+                                font-size: 17px;
+                            }
+                            span{
+                                font-size: 15px;
+                            }
+                        }
+                        hr{
+                            display: none;
+                        }
+                    }
+                }
+            }
+        }
+        .contact{
+            .contact-center{
+                flex-direction: column;
+                gap: 80px;
+                .contact-left{
+                    width: 100%;
+                    .message{
+                        h2{
+                            font-size: 25px;
+                            &::after{
+                                top: 40px;
+                            }
+                        }
+                        .message-btn{
+                            font-size: 17px;
+                        }
+                    }
+                }
+                .contact-right{
+                    width: 100%;
+                    h2{
+                        font-size: 25px;
+                        &::after{
+                            top: 40px;
+                        }
+                    }
+                    p{
+                        font-size: 16px;
+                    }
+                }
+            }
+        }
+        .map-section{
+            .map{
+                h2{
+                    font-size: 25px;
+                    &::after{
+                        top: 40px;
+                    } 
+                }
+                iframe{
+                    height: 250px;
+                }
+            }
+        }
+        footer{
+            .foot{
+                .bottom{
+                    flex-direction: column;
+                    align-items: flex-start;
+                    gap: 30px;
+                    .footer-about{
+                        width: 50%;
+                        .icons{
+                            img{
+                                width: 25px;
+                            }
+                        }
+                    }
+                    .foot-nav{
+                        width: 100%;
+                        .nav-links{
+                            flex-direction: row;
+                            a{
+                                display: flex;
+                            }
+                        }
+                    }
+                    .foot-contact{
+                        flex-direction: row;
+                    }
+                }
+                .copyrighter{
+                    font-size: 16px;
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width:576px){
+    main{
+        .home-header{
+            .header-cover{
+                width: 100%;
+                h1{
+                    font-size: 25px;
+                    &::after{
+                        left: 120px;
+                        top: 40px;
+                    }
+                }
+                p{
+                    font-size: 16px;
+                    text-align: center;
+                }
+                .btn{
+                    font-size: 16px;
+                }
+            }
+        }
+        .info{
+            .info-card{
+                .icon{
+                    .title{
+                        font-size: 16px;
+                    }
+                    .value{
+                        font-size: 15px;
+                    }
+                }
+            }
+        }
+        .highlight-section{
+            .preview-gallery{
+                h2{
+                    font-size: 25px;
+                    &::after{
+                        left: 100px;
+                    }
+                }
+            }
+        }
+        .gallery-head{
+            .filter-gallery{
+                left: 30px;
+                padding: 10px;
+                bottom: -40px;
+            }
+            .gallery-title{
+                width: 80%;
+            }
+        }
+        .about-page, .contact-page{
+            .about, .contact-header{
+                .text{
+                    width: 100%;
+                }
+            }
+        }
+        .about-exhibition{
+            .parts{
+                .left{
+                    h2{
+                        font-size: 25px;
+                        &::after{
+                            top: 40px;
+                        }
+                    }
+                    .text{
+                        p{
+                            font-size: 15px;
+                        }
+                    }
+                }
+            }
+        }
+        .contact{
+            .contact-center{
+                .contact-left{
+                    .message{
+                        .message-btn{
+                            font-size: 16px;
+                        }
+                    }
+                }
+                .contact-right{
+                    .contact-detail{
+                        .detail{
+                            .bold{
+                                font-size: 16px;
+                            }
+                            span{
+                                font-size: 14px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        footer{
+            .foot{
+                .copyrighter{
+                    font-size: 15px;
+                }
+                .bottom{
+                    .footer-about{
+                        width: 100%;
+                        img{
+                            width: 200px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width:460px){
+    main{
+        .about-exhibition{
+            .parts{
+                .left{
+                    h2{
+                        &::after{
+                            top: 70px;
+                        }
+                    }
+                }
+            }
         }
     }
 }
